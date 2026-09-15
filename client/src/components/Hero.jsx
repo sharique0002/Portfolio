@@ -37,10 +37,11 @@ const Hero = () => {
                     {/* Left Side - Title & Description */}
                     <div className="hero-left">
                         <div className="hero-category">
-                            <span className="label-ribbon">Full-stack Development</span>
-                            <span className="label-ribbon">Cloud Computing</span>
-                            <span className="label-ribbon">DevOps Engineering</span>
-                            <span className="label-ribbon">DSA (Data Structures & Algorithms)</span>
+                            <span className="label-ribbon">Software Engineering</span>
+                            <span className="label-ribbon">AI-Native Products</span>
+                            <span className="label-ribbon">Full-stack & Backend</span>
+                            <span className="label-ribbon">Cloud & DevOps</span>
+                            <span className="label-ribbon">DSA</span>
                         </div>
 
                         <h1 className="hero-title">
@@ -49,14 +50,12 @@ const Hero = () => {
                         </h1>
 
                         <div className="hero-meta">
-                            <p className="meta-item"></p>
-                            <p className="meta-item"></p>
+                            <p className="meta-item">Software Engineer | AI-Native Products | Full-Stack & Backend</p>
                         </div>
 
                         <div className="hero-description">
-                            <h4 className="description-title"></h4>
                             <p>
-                                I am a Full-Stack Web Developer and relentless problem-solver with deep expertise in Cloud Computing, DevOps, and Data Structures & Algorithms (DSA). A lifelong learner by principle and an innovator by habit, I build scalable, resilient systems that don’t just work—they endure. Every line of code is written with intent: to solve real-world problems, optimize performance, and move technology forward with measurable impact.
+                                Computer Science undergraduate with hands-on experience building AI-powered applications, full-stack web applications, backend services, REST APIs, agentic AI workflows, real-time web applications, and performance-optimized systems. A relentless problem-solver with deep expertise in Cloud Computing, DevOps, and Data Structures & Algorithms (DSA), building scalable, resilient architectures that solve real-world problems with measurable impact.
                             </p>
                         </div>
 
@@ -65,6 +64,14 @@ const Hero = () => {
                             <div className="tech-item">
                                 <div className="tech-icon">⚛️</div>
                                 <span>React</span>
+                            </div>
+                            <div className="tech-item">
+                                <div className="tech-icon">🔷</div>
+                                <span>TypeScript</span>
+                            </div>
+                            <div className="tech-item">
+                                <div className="tech-icon">⚡</div>
+                                <span>FastAPI</span>
                             </div>
                             <div className="tech-item">
                                 <div className="tech-icon">🟢</div>
@@ -114,7 +121,7 @@ const Hero = () => {
                                     <div className="hero-image-overlay brightness-50">
                                         <h3>SHARIQUE HUSSAIN</h3>
                                         <p className="overlay-tagline">Engineer of Ideas | Traveler in Learning</p>
-                                        <p className="overlay-roles">Full-Stack Developer • Cloud Computing • DevOps Engineer</p>
+                                        <p className="overlay-roles">Software Engineer • AI-Native Products • Full-Stack & Backend</p>
                                     </div>
                                 </div>
                             </div>

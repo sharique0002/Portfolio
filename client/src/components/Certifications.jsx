@@ -1,12 +1,30 @@
 import './Certifications.css'
 
-const Certifications = () => {
-    const certifications = [
+export const certifications = [
+        // ── 2026 ──────────────────────────────────────────────
+        {
+            title: "JavaScript (Intermediate)",
+            issuer: "HackerRank",
+            date: "August 2026",
+            path: "/certificates/javascript_intermediate certificate.pdf"
+        },
+        {
+            title: "Frontend Developer (React)",
+            issuer: "HackerRank",
+            date: "July 2026",
+            path: "/certificates/frontend_developer_react certificate.pdf"
+        },
+        {
+            title: "Software Engineer Intern",
+            issuer: "HackerRank",
+            date: "March 2026",
+            path: "/certificates/software_engineer_intern certificate.pdf"
+        },
         // ── 2025 ──────────────────────────────────────────────
         {
-            title: "CLOUD Computing",
+            title: "Cloud Computing",
             issuer: "IIT Kharagpur",
-            date: "2025",
+            date: "October 2025",
             path: "/certificates/Cloud Computing.pdf"
         },
         {
@@ -20,12 +38,6 @@ const Certifications = () => {
             issuer: "Oracle",
             date: "2026",
             path: "/certificates/Database Oracle.pdf"
-        },
-        {
-            title: "Software Engineer Intern",
-            issuer: "HackerRank",
-            date: "2026",
-            path: "/certificates/software_engineer_intern certificate.pdf"
         },
         {
             title: "Build Generative AI Apps and Solutions with No-Code Tools",
@@ -58,9 +70,9 @@ const Certifications = () => {
             path: "/certificates/Data Structure and Algorithm using Java Programming.pdf"
         },
         {
-            title: "Git and Github",
-            issuer: "Cipher School",
-            date: "2026",
+            title: "Git and GitHub",
+            issuer: "CipherSchools",
+            date: "January 2026",
             path: "/certificates/Git and Github.pdf"
         },
         {
@@ -91,7 +103,7 @@ const Certifications = () => {
         {
             title: "Linux For Developer",
             issuer: "Linux Foundation",
-            date: "2026",
+            date: "February 2026",
             path: "/certificates/Linux For Developer.pdf"
         },
         {
@@ -109,7 +121,7 @@ const Certifications = () => {
         {
             title: "Using Git for Distributed Development",
             issuer: "Linux Foundation",
-            date: "2026",
+            date: "February 2026",
             path: "/certificates/Using Git for Distributed Development.pdf"
         },
         {
@@ -211,6 +223,9 @@ const Certifications = () => {
         }
     ]
 
+export const totalCertCount = certifications.length
+
+const Certifications = () => {
     return (
         <section id="certifications" className="certifications">
             {/* Floating Decorative Elements */}
@@ -231,12 +246,16 @@ const Certifications = () => {
             <div className="container">
                 <div className="section-header">
                     <div className="title-emoji">🏆</div>
-                    <h2>My Achievements</h2>
+                    <h2>My Certificates</h2>
                     <p>Celebrating every learning milestone! 🎉</p>
                 </div>
 
                 <div className="certifications-grid">
-                    {[...certifications].sort((a, b) => parseInt(b.date) - parseInt(a.date)).map((cert, index) => (
+                    {[...certifications].sort((a, b) => {
+                        const yearA = parseInt(a.date.match(/\d{4}/)?.[0] || a.date) || 0
+                        const yearB = parseInt(b.date.match(/\d{4}/)?.[0] || b.date) || 0
+                        return yearB - yearA
+                    }).map((cert, index) => (
                         <div
                             key={index}
                             className="cert-card"

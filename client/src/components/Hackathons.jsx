@@ -4,66 +4,68 @@ const Hackathons = () => {
     const hackathons = [
         {
             title: "TECH SYNERGY",
-            badge: "🥈 2ND PLACE — CipherSchools",
+            badge: "🥈 2ND PLACE — Plutonn (CipherSchools)",
             badgeColor: "#C0C0C0",
-            date: "August 2026",
+            date: "July 2026",
             team: "Solo Participant | Sharique Hussain | Recognized by Plutonn (CipherSchools)",
-            problem: "A technical competition organized by Plutonn, an initiative of CipherSchools, challenging participants to demonstrate strong problem-solving, programming, and analytical skills. The event provided an excellent platform to apply technical knowledge in a competitive environment and reinforced commitment to continuous learning and software engineering excellence.",
-            technologies: ["Problem Solving", "Programming", "Analytical Skills", "Software Engineering", "Competitive Programming"],
+            problem: "Awarded 2nd place in Plutonn's coding competition. A technical competition organized by Plutonn, an initiative of CipherSchools, challenging participants to demonstrate strong problem-solving, programming, and analytical skills in a competitive timed environment.",
+            technologies: ["C++", "DSA", "Problem Solving", "Competitive Programming", "Software Engineering"],
             highlights: [
-                "🥈 Secured 2nd Position among all participants",
+                "🥈 Awarded 2nd place in Plutonn's coding competition",
                 "Organized by Plutonn — an initiative of CipherSchools",
-                "Demonstrated exceptional problem-solving and programming skills",
-                "Recognized among the Top 5 performers",
-                "Strengthened competitive programming and software engineering experience"
+                "Demonstrated exceptional algorithmic problem-solving and programming speed",
+                "Recognized among the Top 5 performers out of all participants",
+                "Strengthened competitive programming and software engineering mastery"
             ],
             certificateLink: "/certificates/Tech_Synergy_Certificate.png"
         },
         {
             title: "FRONTEND BATTLE 3.0",
-            badge: "TOP 15 — IIT Bhubaneswar",
+            badge: "🏆 TOP 10 FINALIST — IIT Bhubaneswar",
             badgeColor: "#1E88E5",
             date: "June 2026",
             team: "Solo Participant | Sharique Hussain | Recognized by WebnD, IIT Bhubaneswar",
-            problem: "A competitive frontend development hackathon organized by WebnD, the Web and Design Society of IIT Bhubaneswar, challenging participants to showcase creative frontend skills, innovative UI/UX design, and technical excellence in web development over a 3-day sprint.",
-            technologies: ["HTML", "CSS", "JavaScript", "React.js", "UI/UX Design", "Responsive Design"],
+            problem: "A competitive frontend engineering hackathon organized by WebnD, the Web and Design Society of IIT Bhubaneswar. Built FLUX, a high-performance React application processing live telemetry streams every 200 ms with ~60 FPS rendering.",
+            technologies: ["React.js", "TypeScript", "Vite", "Chart.js", "Tailwind CSS", "Virtualization", "Performance Optimization"],
             highlights: [
-                "Achieved Top 15 Creative Performer out of all participants",
-                "Recognized for outstanding creative design and frontend innovation",
-                "3-day intensive hackathon from 26th to 28th June 2026",
+                "Top 10 Finalist in competitive frontend engineering hackathon",
+                "Built FLUX, a high-performance React application processing live telemetry streams every 200 ms",
+                "Engineered ~60 FPS canvas/chart rendering with memoization, lazy loading, and virtualization",
+                "Recognized for outstanding creative design, engineering performance, and UI/UX innovation",
                 "Organized by WebnD — Web and Design Society of IIT Bhubaneswar"
             ],
             certificateLink: "/certificates/IIT bhubaneswar.pdf"
         },
         {
             title: "AGENTIC AI HACKATHON 2026",
-            badge: "SELECTED — Global",
+            badge: "🤖 OFFICIAL RECOGNITION — Ksolves",
             badgeColor: "#8B5CF6",
             date: "April 2026",
             team: "Solo Participant | Sharique Hussain | Recognized by Ksolves",
-            problem: "Build an Agentic AI solution capable of autonomously handling customer support workflows end-to-end — an intelligent resolution agent that ingests tickets, reasons through multi-step decisions, executes tool calls (order lookups, refunds), recovers from failures, and escalates complex cases. The system needed to demonstrate production-ready engineering: concurrency, resilience, auditability, and structured state management.",
-            technologies: ["Python", "OpenAI GPT", "LangChain", "AsyncIO", "ReAct Architecture", "Tool Calling", "Git"],
+            problem: "Selected among 2,000+ global participants and received official recognition from Ksolves for developing an autonomous AI support system (CARE). Engineered an Agentic AI solution capable of autonomously handling customer support workflows end-to-end with multi-step reasoning, tool execution, and fault-tolerant concurrency.",
+            technologies: ["Python", "FastAPI", "AsyncIO", "LangChain", "LLM APIs", "Agentic AI", "ReAct Architecture", "Tool Calling"],
             highlights: [
-                "Selected among 2,000+ global builders",
+                "Selected among 2,000+ global participants",
+                "Received official recognition from Ksolves for developing an autonomous AI support system",
                 "Built autonomous multi-step reasoning agent with tool orchestration",
-                "Implemented confidence-based escalation & error recovery",
-                "Concurrent ticket processing with audit logging",
-                "Official recognition from Ksolves for Agentic AI engineering"
+                "Implemented confidence-based escalation, retry/fallback mechanisms, and audit logging",
+                "Engineered concurrent ticket processing using AsyncIO for latency reduction"
             ],
             certificateLink: "/certificates/Agentic AI Hackathon 2026.pdf"
         },
         {
             title: "WEB-A-THON 2.0",
-            badge: "TOP 5 — University Level",
+            badge: "⚡ TOP 5 FINALIST — University Level",
             badgeColor: "#F7B731",
             date: "February 2026",
             team: "Team Name: LearnZ | Team Leader: Sharique Hussain | 4 Members",
-            problem: "To build a web-based solution focused on improving learning efficiency and user experience within a 24-hour deadline",
-            technologies: ["React.js", "Tailwind CSS", "Node.js", "FastAPI", "REST APIs"],
+            problem: "Led a 4-member team to develop a full-stack learning platform using React.js, FastAPI, and REST APIs within a 24-hour hackathon sprint.",
+            technologies: ["React.js", "Tailwind CSS", "FastAPI", "REST APIs", "Python"],
             highlights: [
-                "Ranked among Top 5 teams in university-level competition",
-                "Demonstrated rapid prototyping and cross-functional collaboration",
-                "Recognized for outstanding design, development, and strategic thinking"
+                "Ranked among Top 5 teams in 24-hour university-level hackathon",
+                "Led a 4-member team as Team Leader (LearnZ)",
+                "Delivered full-stack platform with React.js, FastAPI, and REST APIs",
+                "Recognized for rapid prototyping, architecture, and collaborative execution"
             ],
             certificateLink: "/certificates/Hackathon_02.pdf"
         },

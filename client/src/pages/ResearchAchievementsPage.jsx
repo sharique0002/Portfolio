@@ -196,7 +196,6 @@ const ResearchAchievementsPage = () => {
                 <div className="empty-state">
                     <i className="fas fa-folder-open"></i>
                     <p>No research achievements yet</p>
-                    {isAdmin && <p>Upload some files to get started!</p>}
                 </div>
             )}
         </div>

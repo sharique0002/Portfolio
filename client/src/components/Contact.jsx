@@ -19,7 +19,6 @@ const Contact = () => {
                 {/* Main Heading */}
                 <h2 className="contact-title">GET IN TOUCH</h2>
 
-
                 {/* Bottom Section */}
                 <div className="contact-bottom">
                     <button onClick={scrollToTop} className="back-to-top-btn">
@@ -53,7 +52,6 @@ const Contact = () => {
                         >
                             <i className="fas fa-envelope"></i>
                         </a>
-
                     </div>
                 </div>
 

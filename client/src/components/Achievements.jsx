@@ -91,9 +91,9 @@ const Achievements = () => {
 
     const handleDownload = async (format) => {
         const fileMap = {
-            'PDF': '/resumes/MSH.pdf',
-            'DOC': '/resumes/MSH.docx',
-            'TXT': '/resumes/MSH_CV.txt'
+            'PDF': '/resumes/SDE.pdf',
+            'DOC': '/resumes/SDE.docx',
+            'TXT': '/resumes/SDE_CV.txt'
         }
 
         const filePath = fileMap[format]
@@ -120,74 +120,76 @@ const Achievements = () => {
         <section id="achievements" className="achievements">
             <div className="container">
                 {/* First UI Section - Hackathon Cards with Detailed Info */}
-                <div className="achievements-grid">
-                    {achievements.map((achievement, index) => (
-                        <div
-                            key={index}
-                            className={`hackathon-detail-card ${isVisible ? 'slide-up' : ''}`}
-                            style={{ animationDelay: `${index * 0.2}s` }}
-                        >
-                            {/* Header Section */}
-                            <div className="hackathon-header">
-                                <div className="hackathon-icon-large">{achievement.icon}</div>
-                                <div className="hackathon-title-section">
-                                    <h3 className="hackathon-title">{achievement.title}</h3>
-                                    <span className="achievement-badge">{achievement.achievement}</span>
+                {achievements.length > 0 && (
+                    <div className="achievements-grid">
+                        {achievements.map((achievement, index) => (
+                            <div
+                                key={index}
+                                className={`hackathon-detail-card ${isVisible ? 'slide-up' : ''}`}
+                                style={{ animationDelay: `${index * 0.2}s` }}
+                            >
+                                {/* Header Section */}
+                                <div className="hackathon-header">
+                                    <div className="hackathon-icon-large">{achievement.icon}</div>
+                                    <div className="hackathon-title-section">
+                                        <h3 className="hackathon-title">{achievement.title}</h3>
+                                        <span className="achievement-badge">{achievement.achievement}</span>
+                                    </div>
                                 </div>
-                            </div>
 
-                            {/* Info Grid */}
-                            <div className="hackathon-info-grid">
-                                <div className="info-item">
-                                    <span className="info-label">📅 Date</span>
-                                    <span className="info-value">{achievement.date}</span>
+                                {/* Info Grid */}
+                                <div className="hackathon-info-grid">
+                                    <div className="info-item">
+                                        <span className="info-label">📅 Date</span>
+                                        <span className="info-value">{achievement.date}</span>
+                                    </div>
+                                    <div className="info-item">
+                                        <span className="info-label">👥 Team</span>
+                                        <span className="info-value">{achievement.teamSize}</span>
+                                    </div>
                                 </div>
-                                <div className="info-item">
-                                    <span className="info-label">👥 Team</span>
-                                    <span className="info-value">{achievement.teamSize}</span>
+
+                                {/* Problem Statement */}
+                                <div className="hackathon-section">
+                                    <h4 className="section-title">💡 Problem Statement</h4>
+                                    <p className="section-content">{achievement.problem}</p>
                                 </div>
-                            </div>
 
-                            {/* Problem Statement */}
-                            <div className="hackathon-section">
-                                <h4 className="section-title">💡 Problem Statement</h4>
-                                <p className="section-content">{achievement.problem}</p>
-                            </div>
-
-                            {/* Technologies Used */}
-                            <div className="hackathon-section">
-                                <h4 className="section-title">🛠️ Technologies Used</h4>
-                                <div className="tech-badges">
-                                    {achievement.technologies.map((tech, i) => (
-                                        <span key={i} className="tech-badge">{tech}</span>
-                                    ))}
+                                {/* Technologies Used */}
+                                <div className="hackathon-section">
+                                    <h4 className="section-title">🛠️ Technologies Used</h4>
+                                    <div className="tech-badges">
+                                        {achievement.technologies.map((tech, i) => (
+                                            <span key={i} className="tech-badge">{tech}</span>
+                                        ))}
+                                    </div>
                                 </div>
+
+                                {/* Key Highlights */}
+                                <div className="hackathon-section">
+                                    <h4 className="section-title">⭐ Key Highlights</h4>
+                                    <ul className="highlights-list">
+                                        {achievement.highlights.map((highlight, i) => (
+                                            <li key={i}>{highlight}</li>
+                                        ))}
+                                    </ul>
+                                </div>
+
+                                {/* View Certificate Button */}
+                                {achievement.certificate && (
+                                    <button
+                                        className="view-certificate-btn"
+                                        onClick={() => handleViewCertificate(achievement.certificate)}
+                                    >
+                                        <span>📜 View Certificate</span>
+                                    </button>
+                                )}
+
+                                <div className="card-glow"></div>
                             </div>
-
-                            {/* Key Highlights */}
-                            <div className="hackathon-section">
-                                <h4 className="section-title">⭐ Key Highlights</h4>
-                                <ul className="highlights-list">
-                                    {achievement.highlights.map((highlight, i) => (
-                                        <li key={i}>{highlight}</li>
-                                    ))}
-                                </ul>
-                            </div>
-
-                            {/* View Certificate Button */}
-                            {achievement.certificate && (
-                                <button
-                                    className="view-certificate-btn"
-                                    onClick={() => handleViewCertificate(achievement.certificate)}
-                                >
-                                    <span>📜 View Certificate</span>
-                                </button>
-                            )}
-
-                            <div className="card-glow"></div>
-                        </div>
-                    ))}
-                </div>
+                        ))}
+                    </div>
+                )}
 
                 {/* Second UI Section - Resume Showcase (Product Style) */}
                 <div className={`resume-section ${isVisible ? 'fade-in' : ''}`}>
@@ -315,7 +317,7 @@ const Achievements = () => {
                             ✕
                         </button>
                         <iframe
-                            src="/resumes/MSH.pdf"
+                            src="/resumes/SDE.pdf"
                             style={{
                                 width: '100%',
                                 height: '100%',

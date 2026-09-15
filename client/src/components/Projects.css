@@ -109,6 +109,7 @@
 /* ── Module Colors ───────────────────────────────────── */
 .module-reborn { --module-color: #3B82F6; --module-bg: #EFF6FF; --module-accent: #1E40AF; --module-glow: rgba(59,130,246,0.12); }
 .module-agent  { --module-color: #7C3AED; --module-bg: #F5F3FF; --module-accent: #5B21B6; --module-glow: rgba(124,58,237,0.12); }
+.module-flux   { --module-color: #0284C7; --module-bg: #F0F9FF; --module-accent: #0369A1; --module-glow: rgba(2,132,199,0.12); }
 .module-rag    { --module-color: #0891B2; --module-bg: #ECFEFF; --module-accent: #155E75; --module-glow: rgba(8,145,178,0.12); }
 .module-learnix{ --module-color: #059669; --module-bg: #ECFDF5; --module-accent: #065F46; --module-glow: rgba(5,150,105,0.12); }
 .module-legacy { --module-color: #D97706; --module-bg: #FFFBEB; --module-accent: #92400E; --module-glow: rgba(217,119,6,0.12); }
@@ -551,6 +552,51 @@
 
 .demo-link { background: var(--module-color); color: white; }
 .demo-link:hover { opacity: 0.9; transform: translateY(-2px); box-shadow: 0 4px 16px var(--module-glow); color: white; }
+
+/* ── Deep Dive Engineering Case Study ─────────────────── */
+.deep-dive-section {
+    margin-top: 1.2rem;
+    padding-top: 1.2rem;
+    border-top: 1px dashed rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    animation: fadeIn 0.3s ease-out forwards;
+}
+
+.deep-dive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.9rem;
+}
+
+.deep-dive-card {
+    padding: 0.9rem 1.1rem;
+    background: var(--bg-light-gray);
+    border-radius: 8px;
+    border-left: 3px solid var(--module-color);
+}
+
+.deep-dive-card h6 {
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--module-color);
+    margin-bottom: 0.35rem;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.deep-dive-card p {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+}
 
 /* ── Floating Decorations ────────────────────────────── */
 .projects-elegant .floating-decor {

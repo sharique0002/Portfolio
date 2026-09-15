@@ -1,0 +1,64 @@
+Md Sharique Hussain
+Email: shariquehussain03@gmail.com | Mobile: +91-9279188328
+LinkedIn: https://www.linkedin.com/in/shariquehussain02/
+GitHub: https://github.com/Sharique002
+Portfolio: https://shariqueportfolio.vercel.app
+Skills
+Programming Languages: JavaScript (ES6+), TypeScript, Python, C++, SQL
+Frontend Development: React.js, Next.js, HTML5, CSS3, Tailwind CSS, Responsive Web Design, Component-Based Architecture
+Frontend Concepts: State Management, REST API Integration, Event-Driven UI, Performance Optimization, Lazy Loading, Memoization, Virtualization
+Backend Development: Node.js, FastAPI, REST APIs, API Design, AsyncIO
+Databases & Backend Services: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Firebase (Authentication, Firestore)
+AI & LLM Engineering: LLM APIs, AI Agents, LangChain, RAG, Vector Stores, Retrieval, Prompt & Context Engineering, Tool Orchestration, LLM Evaluation
+Cloud & Infrastructure: AWS, ECS, ECR, Fargate, CloudWatch, Docker, Linux (CLI)
+Testing & Quality Assurance: Cypress, Unit Testing, End-to-End (E2E) Testing
+Tools & Platforms: Git, GitHub, Browser Developer Tools, Vite
+Core Computer Science: Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, Computer Networks, DBMS, System Design, Low-Level Design
+Professional Skills: Problem Solving, Debugging, Collaboration, Communication, Agile Development
+Projects
+FLUX — High-Performance Client-Side Telemetry Platform | 🔗May’ 2026 - Jun' 2026
+Developed a modular single-page web application using React and TypeScript to process live telemetry streams every 200 ms while maintaining ~60 FPS rendering.
+Designed reusable UI components with event-driven architecture and modular state management, enabling scalable and maintainable frontend development.
+Implemented real-time dashboards with filtering, sorting, data visualization, CSV export, and responsive UI
+for telemetry datasets.
+Optimized rendering performance using virtualization, memoization, lazy loading, and efficient state updates to handle continuously changing data.
+Tech Stack: React.js, TypeScript, Vite, Chart.js, Tailwind CSS
+reBorn_i — Hiring Probability Intelligence Platform | 🔗Jan' 2025 – Apr' 2025
+Developed a full-stack AI-powered web application for resume parsing, candidate evaluation, and recruiter workflow visualization.
+Designed and implemented REST APIs using FastAPI and PostgreSQL for candidate scoring and interview probability analysis.
+Integrated embeddings-based retrieval and semantic matching to support candidate-job evaluation and intelligent recommendations.
+Structured frontend and backend modules with a modular architecture, optimizing API communication and application performance.
+Tech Stack: Next.js, React.js, TypeScript, FastAPI, PostgreSQL, REST APIs, Embeddings, Retrieval
+CARE — Customer Autonomous Resolution Engine | 🔗May' 2025 – Jul' 2025
+Developed an AI-powered customer support workflow engine using Python for automated ticket processing and autonomous resolution workflows.
+Implemented agentic AI workflows with LLM integration and tool orchestration for multi-step ticket processing and decision making.
+Implemented asynchronous task execution using AsyncIO to support concurrent workflow processing and improve throughput.
+Designed fault-tolerant workflows with retry, fallback, escalation, and logging mechanisms, exposing modular REST APIs through FastAPI.
+Tech Stack: Python, FastAPI, AsyncIO, LangChain, REST APIs, LLM APIs, Agentic AI
+Certificates
+Frontend Developer (React) — HackerRank | 🔗Jul' 2026
+JavaScript (Intermediate) — HackerRank | 🔗Aug' 2026
+Linux for Developers — Linux Foundation | 🔗Feb' 2026
+Using Git for Distributed Development — Linux Foundation | 🔗Feb' 2026
+Git and GitHub — CipherSchools | 🔗Jan' 2026
+Cloud Computing — IIT Kharagpur | 🔗Oct' 2025
+TECHNICAL HIGHLIGHTS
+Earned 5★ HackerRank ratings in both C and C++.
+Built 10+ software engineering projects spanning frontend, backend, and AI-powered applications.
+Experience building responsive web applications, integrating REST APIs, optimizing UI performance, and developing scalable backend services.
+Strong interest in modern frontend engineering, component-based architecture, performance optimization, and full-stack web development.
+ACHIEVEMENTS
+Tech Synergy 2026 | 2nd PlaceJul' 2026
+Awarded 2nd place in Plutonn's coding competition for strong problem-solving and programming skills.
+Frontend Battle 2026 | Top 10 FinalistJun' 2026
+Built FLUX, a high-performance React application processing live telemetry streams every 200 ms using custom virtualization, modular state management, and event-driven architecture.
+Agentic AI Hackathon 2026 | Solo ParticipantApr’ 2026 Selected among 2,000+ global participants and received official recognition from Ksolves for developing an autonomous AI support system.
+WEB-A-THON 2.0 | Top 5 FinalistFeb’ 2026
+Led a 4-member team to develop a full-stack learning platform using React.js, FastAPI, and REST APIs within a 24-hour hackathon.
+Education
+Lovely Professional UniversityPunjab, India
+Bachelor of Technology - Computer Science and EngineeringSince Aug’ 2023
+Mount Egmont High SchoolHazaribagh, India
+IntermediateApr’ 2022 – Mar’ 2023
+St. Augustine High SchoolHazaribagh, India
+MatriculationApr’ 2020 – Mar’ 2021

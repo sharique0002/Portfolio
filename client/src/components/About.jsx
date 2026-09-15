@@ -1,3 +1,6 @@
+import { totalProjectsCount } from './Projects'
+import { totalTechCount } from './Skills'
+import { totalCertCount } from './Certifications'
 import './About.css'
 
 const About = () => {
@@ -23,8 +26,9 @@ const About = () => {
                             <div className="profile-info">
                                 <h3>SHARIQUE HUSSAIN</h3>
                                 <p className="profile-roles">
-                                    <span className="role-badge">Full-Stack Developer</span>
-                                    <span className="role-badge">AI Developer</span>
+                                    <span className="role-badge">Software Engineer</span>
+                                    <span className="role-badge">AI-Native Products</span>
+                                    <span className="role-badge">Full-Stack & Backend</span>
                                     <span className="role-badge">DSA</span>
                                     <span className="role-badge">Cloud & DevOps</span>
                                 </p>
@@ -35,35 +39,36 @@ const About = () => {
                         <div className="about-description-card">
                             <h4>👨‍💻 Who I Am</h4>
                             <p>
-                                I'm a passionate <strong>Full-Stack Developer</strong> and <strong>AI Developer </strong>
-                                specializing in building scalable web applications and intelligent systems.
-                                With expertise in the <strong>MERN stack</strong>, <strong>Cloud & DevOps</strong>, and <strong>Data Structures & Algorithms</strong>,
-                                I create solutions that are both powerful and user-friendly.
+                                I am a <strong>Computer Science undergraduate</strong> with hands-on experience building 
+                                <strong> AI-powered applications</strong>, <strong>full-stack web applications</strong>, 
+                                <strong> backend services</strong>, <strong>REST APIs</strong>, <strong>agentic AI workflows</strong>, 
+                                <strong> real-time web applications</strong>, and <strong>performance-optimized systems</strong>.
                             </p>
                             <p>
-                                My journey in tech combines software engineering excellence with cutting-edge
-                                artificial intelligence. I'm dedicated to leveraging modern technologies to
-                                solve real-world problems and create impactful digital experiences.
+                                My journey in tech combines software engineering excellence with cutting-edge 
+                                artificial intelligence. With strong proficiencies in <strong>React</strong>, <strong>TypeScript</strong>, 
+                                <strong> Python</strong>, <strong>FastAPI</strong>, <strong>Node.js</strong>, <strong>PostgreSQL</strong>, and <strong>Cloud & DevOps</strong>, 
+                                I build scalable, reliable architectures with high engineering rigor.
                             </p>
                             <p>
-                                Whether it's developing full-stack applications, implementing AI models, or
-                                architecting cloud infrastructure, I bring creativity, technical depth, and
-                                a problem-solving mindset to every project.
+                                Whether architecting autonomous agentic workflows with multi-step reasoning and tool orchestration, 
+                                designing high-throughput asynchronous backend APIs, or rendering 60 FPS real-time telemetry pipelines, 
+                                I bring creativity, technical depth, and a relentless problem-solving mindset.
                             </p>
                         </div>
 
                         {/* Quick Stats */}
                         <div className="quick-stats">
                             <div className="stat-item">
-                                <div className="stat-number">6+</div>
+                                <div className="stat-number">{totalProjectsCount}+</div>
                                 <div className="stat-label">Projects</div>
                             </div>
                             <div className="stat-item">
-                                <div className="stat-number">25+</div>
+                                <div className="stat-number">{totalTechCount}+</div>
                                 <div className="stat-label">Technologies</div>
                             </div>
                             <div className="stat-item">
-                                <div className="stat-number">30+</div>
+                                <div className="stat-number">{totalCertCount}+</div>
                                 <div className="stat-label">Certifications</div>
                             </div>
                         </div>
@@ -76,14 +81,25 @@ const About = () => {
                             <div className="card-icon">🎓</div>
                             <h3 className="card-title">EDUCATION</h3>
                             <div className="timeline-item">
-                                <span className="timeline-year">2023 - 2027</span>
-                                <h4>B.Tech in Computer Science & Engineering</h4>
+                                <h4>Bachelor of Technology — Computer Science and Engineering</h4>
                                 <ul className="timeline-details">
                                     <li>Specialization in Full-Stack Development & Cloud Computing with DevOps</li>
-                                    <li>Focus on Artificial Intelligence.</li>
-                                    <li>Relevant Coursework: Data Structures, AI/ML, Web Technologies</li>
+                                    <li>Focus on Artificial Intelligence & AI-Native Product Architecture</li>
+                                    <li>Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, Computer Networks, DBMS, System Design</li>
                                 </ul>
                             </div>
+                        </div>
+
+                        {/* Technical Highlights */}
+                        <div className="detail-card">
+                            <div className="card-icon">⭐</div>
+                            <h3 className="card-title">TECHNICAL HIGHLIGHTS</h3>
+                            <ul className="timeline-details">
+                                <li><strong>5★ Rating:</strong> 5★ HackerRank ratings in both C and C++.</li>
+                                <li><strong>10+ Projects:</strong> Built 10+ software engineering projects across frontend, backend, AI-powered applications, and real-time systems.</li>
+                                <li><strong>Scalable Systems:</strong> Deep experience with REST APIs, scalable backend services, asynchronous processing, and frontend performance optimization.</li>
+                                <li><strong>AI-Native Engineering:</strong> Experience with AI-native application patterns including agentic workflows, RAG, retrieval, prompt & context engineering, tool orchestration, and LLM evaluation.</li>
+                            </ul>
                         </div>
 
                         {/* Expertise */}
@@ -94,27 +110,27 @@ const About = () => {
                                 <div className="expertise-item">
                                     <span className="expertise-icon">🌐</span>
                                     <h5>Full-Stack Development</h5>
-                                    <p>MERN, Next.js, RESTful APIs</p>
+                                    <p>React, Next.js, TypeScript, REST APIs</p>
                                 </div>
                                 <div className="expertise-item">
                                     <span className="expertise-icon">🤖</span>
-                                    <h5>AI Developer</h5>
-                                    <p>TensorFlow, PyTorch, NLP, CV</p>
+                                    <h5>AI-Native Products</h5>
+                                    <p>AI Agents, LangChain, RAG, LLM APIs</p>
                                 </div>
                                 <div className="expertise-item">
                                     <span className="expertise-icon">🧮</span>
-                                    <h5>DSA (Data Structures & Algorithms)</h5>
-                                    <p>Arrays, Hashing, Sorting</p>
+                                    <h5>DSA & System Design</h5>
+                                    <p>Algorithms, LLD, OOP, High Concurrency</p>
                                 </div>
                                 <div className="expertise-item">
                                     <span className="expertise-icon">☁️</span>
                                     <h5>Cloud & DevOps</h5>
-                                    <p>AWS, Azure, Docker, K8s</p>
+                                    <p>AWS, Docker, Linux, CI/CD, Observability</p>
                                 </div>
                                 <div className="expertise-item">
                                     <span className="expertise-icon">🗄️</span>
                                     <h5>Database Management</h5>
-                                    <p>MongoDB, PostgreSQL</p>
+                                    <p>PostgreSQL, MySQL, MongoDB, Redis</p>
                                 </div>
                             </div>
                         </div>
